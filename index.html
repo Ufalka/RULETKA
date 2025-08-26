@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Колесо Демо-Розыгрыша</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎉 Онлайн - Рандомайзер</h1>
+
+  <div class="input-section">
+    <input type="text" id="nameInput" placeholder="Имя участника">
+    <button onclick="addParticipant()">Добавить</button>
+  </div>
+
+  <img src="реклама.png" alt="Моя картинка" style="max-width: 60%; border-radius: 1px;" />
+
+  <ul id="participantList"></ul>
+
+  <canvas id="wheelCanvas" width="500" height="500"></canvas>
+
+  <div class="winner-section">
+    <input type="text" id="fixedWinner" placeholder="Кто должен выиграть">
+    <button onclick="startSpin()">Запустить колесо</button>
+  </div>
+
+  <p class="disclaimer"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
